@@ -2338,4 +2338,41 @@ body.mv-pc-open{overflow:hidden;}
 .story .story-goal span{display:block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--bordeaux);margin-bottom:8px;font-weight:600;}
 .founder-sec{padding-top:0 !important;}
 .founder-sec .container{border-top:1px solid rgba(28,23,18,.18);padding-top:clamp(56px,7vw,96px);}
-.story-sec{padding-bottom:clamp(40px,5vw,64px) !important;}
+
+
+/* Rotating ring: cut-out portrait (no background) instead of a square photo */
+.spin-photo--cut{
+  width:76%;aspect-ratio:auto;object-fit:contain;box-shadow:none;
+  transform:translateY(6%);
+  -webkit-mask-image:linear-gradient(to bottom,#000 88%,transparent 100%);
+          mask-image:linear-gradient(to bottom,#000 88%,transparent 100%);
+}
+
+/* Prestations CTA: larger cut-out portrait */
+.final-cta--wide .cta-portrait{width:clamp(300px,44vw,700px);right:clamp(0px,2vw,40px);}
+.final-cta--wide .container{padding-right:clamp(300px,40vw,620px);}
+@media (max-width:760px){
+  .final-cta--wide{padding-bottom:clamp(300px,82vw,400px);}
+  .final-cta--wide .cta-portrait{width:min(96vw,460px);right:50%;transform:translateX(50%);}
+  .final-cta--wide .container{padding-right:clamp(20px,5vw,56px);}
+}
+
+/* Home CTA: larger cut-out portrait */
+.final-cta--big .cta-portrait{width:clamp(260px,33vw,520px);right:clamp(0px,2.5vw,48px);}
+.final-cta--big .container{padding-right:clamp(270px,34vw,540px);}
+@media (max-width:760px){
+  .final-cta--big{padding-bottom:clamp(300px,90vw,400px);}
+  .final-cta--big .cta-portrait{width:min(86vw,380px);right:50%;transform:translateX(50%);}
+  .final-cta--big .container{padding-right:clamp(20px,5vw,56px);}
+}
+.final-cta--big{min-height:calc(clamp(260px,33vw,520px) * 1.25 + 40px);display:flex;align-items:center;}
+.final-cta--big > .container{width:100%;}
+@media (max-width:760px){
+  .final-cta--big{display:block;min-height:0;padding-bottom:calc(min(76vw,330px) * 1.25 + 12px);}
+  .final-cta--big .cta-portrait{width:min(76vw,330px);}
+}
+
+/* Header: full gold logo (emblem | scissors | name) */
+header .brand img.brand-logo{width:auto;height:46px;opacity:1 !important;filter:none;}
+@media (max-width:980px){ header .brand img.brand-logo{height:38px;} }
+@media (max-width:420px){ header .brand img.brand-logo{height:30px;} }
