@@ -53,7 +53,11 @@
 <section class="sec-light seam-host story-sec">
   <!-- straddles the seam with the banner above: half the scissors hang into
        the dark banner, half fall into this block -->
-  <img class="seam-accent on-light lg" src="assets/sc.png" alt="Ciseaux de coiffure Meilleure Version, manche bleu nuit à l'emblème doré">
+  <model-viewer id="cis3d" class="seam-accent seam-3d" alt="Ciseaux de coiffure Meilleure Version en 3D, manche bleu nuit à l'emblème doré"
+    autoplay animation-name="couper" loading="eager"
+    camera-controls disable-zoom disable-pan touch-action="pan-y" interaction-prompt="none"
+    camera-orbit="0deg 90deg 100%" min-camera-orbit="-60deg 60deg auto" max-camera-orbit="60deg 120deg auto"
+    environment-image="neutral" exposure="1.1" shadow-intensity="0"></model-viewer>
   <div class="container">
     <div class="story">
       <h2>Un salon né d'un constat.</h2>
@@ -176,5 +180,7 @@
 
 <script src="assets/nav.js" defer></script>
 <script src="assets/booking.js" defer></script>
+<script src="assets/vendor/model-viewer.min.js"></script>
+<script src="assets/cis3d.js"></script>
 </body>
 </html>

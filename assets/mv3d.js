@@ -21,11 +21,11 @@
   if (viewer) {
     if (location.protocol === 'file:') {
       var s = document.createElement('script');
-      s.src = 'assets/objet-mv.glb.js';
+      s.src = 'assets/tondeuse-mv.glb.js';
       s.onload = function () { if (window.MV3D_SRC) viewer.setAttribute('src', window.MV3D_SRC); };
       document.head.appendChild(s);
     } else {
-      viewer.setAttribute('src', 'assets/objet-mv.glb');
+      viewer.setAttribute('src', 'assets/tondeuse-mv.glb');
     }
   }
 
