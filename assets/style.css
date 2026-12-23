@@ -2386,3 +2386,27 @@ model-viewer.seam-3d{
   filter:drop-shadow(0 18px 24px rgba(28,23,18,.28));
 }
 @media (max-width:760px){ model-viewer.seam-3d{width:120px;transform:translateY(-58%);} }
+
+/* ---------- À propos: the scissors cut the hero (assets/cut.js) ---------- */
+.cut-on .cut-stage{position:sticky;top:0;height:100vh;overflow:hidden;background:#fefdfa;}
+.cut-on .cut-stage .page-hero{
+  position:absolute;inset:0;height:100vh;min-height:0;padding:0;
+  display:flex;align-items:center;will-change:transform,clip-path;transform-origin:0 60%;
+}
+.cut-on .cut-stage .page-hero.cut-bot{transform-origin:100% 60%;}
+.cut-on .cut-stage .page-hero .container{padding-top:60px;}
+.cut-line{
+  position:absolute;left:0;height:2px;margin-top:-1px;z-index:4;pointer-events:none;
+  background:linear-gradient(90deg,rgba(245,232,193,.15),rgba(245,232,193,.95));
+  box-shadow:0 0 10px 2px rgba(226,195,131,.55);
+}
+.cut-on .cut-rise{position:relative;z-index:8;}
+.cut-on .story-sec .seam-3d{display:none;}
+.cut-fly{
+  position:fixed;left:0;top:0;z-index:60;pointer-events:none;transform-origin:50% 50%;
+  will-change:transform;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45));
+}
+.cut-fly model-viewer{
+  position:static;display:block;transform:none;filter:none;pointer-events:none;
+  background:transparent;--poster-color:transparent;
+}
